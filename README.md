@@ -1,6 +1,6 @@
 # Premier League Dashboard | 2000-2025
 
-A data analytics project exploring 25 seasons of Premier League football (2000/01 – 2024/25) using SQL and Power BI. The dashboard covers league-wide trends, match dynamics, and a dedicated deep-dive into Arsenal's performance across the same period.
+A data analytics project exploring 25 seasons of Premier League football (2000/2001 – 2024/2025) using SQL and Power BI. The dashboard covers league-wide trends, match dynamics, and a dedicated deep-dive into Arsenal's performance across the same period.
 
 ---
 
@@ -16,7 +16,7 @@ A data analytics project exploring 25 seasons of Premier League football (2000/0
 ## Dataset
 
 - Source: Kaggle
-- Coverage: Premier League match results and statistics, 2000/01 to 2024/25
+- Coverage: Premier League match results and statistics, 2000/2001 to 2024/2025
 - Records: 9,500 matches across 25 seasons
 - Key fields: Match date, season, matchweek, home team, away team, full-time result, half-time result, goals scored, goals conceded, referee, shots, cards, corners
 
