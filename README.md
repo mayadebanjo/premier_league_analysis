@@ -52,7 +52,7 @@ A deeper look at how Premier League matches play out beyond just the result.
 ---
 
 ### Page 3 — Arsenal FC
-A 25-season performance analysis focused exclusively on Arsenal (2000/01 – 2024/25).
+A 25-season performance analysis focused exclusively on Arsenal (2000/2001 – 2024/2025).
 
 **KPIs:** Total Points · Total Wins · Win Rate % · Highest Points Season · Lowest Points Season
 
